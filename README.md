@@ -114,5 +114,13 @@ layout, the art pipeline, and separate pages for [achievements](devdocs/achievem
 - The [LaunchBox games database](https://gamesdb.launchbox-app.com) for genres, years and ratings.
 - The SAROO Saturn ODE menu, whose design this follows.
 
+## License
+
+This project is licensed under the **GNU General Public License v3.0 or later**
+([LICENSE](LICENSE)), which fits the GPL code it builds on: gpSP (GPL v2 or later) is linked
+into `menu.3dsx`, and `ra/ndsb` changes nds-bootstrap (GPL v3). Third-party code keeps its own
+licence: rcheevos (`ra/rcheevos`, `ra/include`) under MIT ([ra/LICENSE](ra/LICENSE)), and
+`ra/rhash/md5.*` under its author's licence in those files.
+
 Nintendo 3DS, Nintendo DS and Game Boy Advance are trademarks of Nintendo. This project is not
 affiliated with or endorsed by Nintendo.

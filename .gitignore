@@ -1,0 +1,19 @@
+# Build outputs
+/build/
+*.3dsx
+*.smdh
+*.elf
+*.map
+*.cia
+
+# Staged SD-card files and converted art (made from EmuMovies sets: never committed)
+/out/
+
+# Personal working notes, kept beside the code but not published: the assistant's project notes
+# (with local paths) and the hardware test diary (with what's on the owner's SD card)
+/CLAUDE.md
+/devdocs/TESTING.md
+
+# Python caches
+__pycache__/
+*.pyc

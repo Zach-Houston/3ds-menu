@@ -21,7 +21,7 @@ INCLUDES        :=  source ra/dsmod ra ra/include ra/rcheevos
 APP_TITLE       :=  Game Shelf
 APP_DESCRIPTION :=  Box art, manuals and achievements for your games
 APP_AUTHOR      :=  3ds-menu
-ICON            :=
+ICON            :=  icon.png
 
 #---------------------------------------------------------------------------------
 ARCH     :=  -march=armv6k -mtune=mpcore -mfloat-abi=hard -mtp=soft

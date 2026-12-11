@@ -22,6 +22,14 @@ made up for these pictures; on your 3DS the menu shows your own games with their
 | <img src="docs/images/achievements.png" width="420" alt="A game's achievements: the list on top, the chosen one in full below"> | <img src="docs/images/gba.png" width="420" alt="The Game Boy Advance shelf: cardboard boxes on top, the game's achievements and saves below"> |
 | **Achievements**: checked offline, unlocks in green | **Game Boy Advance**: played inside the menu |
 
+## Install
+
+Download the latest `3ds-menu-<version>.zip` from
+[Releases](https://github.com/Zach-Houston/3ds-menu/releases), unzip it to your SD card, and
+start **Game Shelf** from the Homebrew Launcher. [docs/INSTALL.md](docs/INSTALL.md) has the
+whole setup: what you need first, where ROMs go, the controls, and the optional box art,
+achievements and game info.
+
 ## Features
 
 - **One library, three systems.** Installed 3DS titles, DS ROMs (started through

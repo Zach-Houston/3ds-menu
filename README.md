@@ -8,6 +8,22 @@ on the menu of the SAROO Saturn ODE.
 It runs from the Homebrew Launcher on a 3DS with Luma3DS, and is built and tested on an
 **Old 3DS XL**.
 
+## Screens
+
+The top and bottom screens together, from the design mockups each screen was built from (the
+covers here are coloured stand-ins: the menu shows your own box art).
+
+| | |
+|---|---|
+| <img src="docs/images/home.png" width="400" alt="The system screen: a tile per system, the player at the top left"> | <img src="docs/images/carousel.png" width="400" alt="The carousel: a system's boxes on top, the chosen game's details below"> |
+| **Systems**: a tile per system; Up picks who's playing | **Carousel**: browse on top, the game's details and buttons below |
+| <img src="docs/images/grid.png" width="400" alt="The grid of covers"> | <img src="docs/images/box.png" width="400" alt="The box view: the case turned toward you"> |
+| **Grid**: every box at once | **Box view**: front, back, inside and cartridge |
+| <img src="docs/images/achievements.png" width="400" alt="A game's achievements list"> | <img src="docs/images/manual.png" width="400" alt="The manual reader: a spread zoomed, the whole sheet below"> |
+| **Achievements**: the set, unlocked ones in green | **Manual**: the booklet page by page, with zoom |
+| <img src="docs/images/gba-playing.png" width="400" alt="A GBA game playing, an unlock shown on the touchscreen"> | |
+| **GBA games** run in the menu; unlocks appear on the touchscreen | |
+
 ## Features
 
 - **One library, three systems.** Installed 3DS titles, DS ROMs (started through
